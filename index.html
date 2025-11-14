@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vertex Logistics</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #071521;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+    header {
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(10, 30, 45, 0.8);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 100;
+    }
+    header img {
+      height: 60px;
+      animation: fadeDown 1.2s ease forwards;
+      opacity: 0;
+    }
+    nav a {
+      color: #3bb497;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #2a8c74;
+    }
+    .hero {
+      text-align: center;
+      padding: 200px 20px 140px;
+      background: linear-gradient(180deg, #071521, #0a1e2d);
+      animation: fadeUp 1.2s ease;
+    }
+    .hero h1 {
+      font-size: 60px;
+      color: #3bb497;
+      margin-bottom: 10px;
+      opacity: 0;
+      animation: fadeUp 1.5s ease forwards;
+    }
+    .hero p {
+      font-size: 22px;
+      max-width: 800px;
+      margin: auto;
+      color: #c7d4dd;
+      opacity: 0;
+      animation: fadeUp 1.8s ease forwards;
+    }
+    .whatsapp-button {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 16px 36px;
+      background-color: #3bb497;
+      color: #071521;
+      font-size: 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      opacity: 0;
+      animation: fadeUp 2s ease forwards;
+    }
+    .whatsapp-button:hover {
+      background-color: #2a8c74;
+    }
+    .services {
+      padding: 100px 60px;
+      background-color: #0a1e2d;
+    }
+    .services h2 {
+      text-align: center;
+      font-size: 42px;
+      color: #3bb497;
+      margin-bottom: 60px;
+      animation: fadeDown 1.3s ease;
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+    .service-box {
+      background-color: #071521;
+      padding: 30px;
+      border-radius: 14px;
+      border: 1px solid #123047;
+      transition: transform 0.4s, box-shadow 0.4s;
+      animation: fadeUp 1.4s ease;
+    }
+    .service-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    .service-box h3 {
+      color: #3bb497;
+      font-size: 24px;
+    }
+    footer {
+      text-align: center;
+      padding: 40px;
+      background-color: #071521;
+      color: #7ea0b8;
+      margin-top: 40px;
+    }
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeDown {
+      0% { opacity: 0; transform: translateY(-40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="Logo.png" alt="Vertex Logistics Logo" />
+    <nav>
+      <a href="#services">Servicios</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Vertex Logistics</h1>
+    <p>Servicio integral de importación y exportación. Gestión completa: proveedores, courier, marítimo, formal, despacho aduanero y entregas puerta a puerta.</p>
+    <a class="whatsapp-button" href="https://wa.me/5491130182380" target="_blank">
+      Contactar por WhatsApp
+    </a>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Nuestros Servicios</h2>
+    <div class="service-grid">
+      <div class="service-box">
+        <h3>Búsqueda de Proveedores</h3>
+        <p>Conectamos tu negocio con proveedores de confianza adaptados a tu presupuesto.</p>
+      </div>
+      <div class="service-box">
+        <h3>Importación Courier</h3>
+        <p>Ideal para cargas rápidas, pequeñas y con seguimiento asegurado.</p>
+      </div>
+      <div class="service-box">
+        <h3>Importación Formal</h3>
+        <p>Gestión completa del proceso aduanero y nacionalización.</p>
+      </div>
+      <div class="service-box">
+        <h3>Importación Marítima</h3>
+        <p>Soluciones de carga eficiente para grandes volúmenes.</p>
+      </div>
+      <div class="service-box">
+        <h3>Exportaciones</h3>
+        <p>Asesoramiento para expandir tu marca al mercado internacional.</p>
+      </div>
+      <div class="service-box">
+        <h3>Despacho Aduanero</h3>
+        <p>Manejo profesional de documentación, permisos y controles.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 Vertex Logistics — Todos los derechos reservados.</p>
+    <p>Contacto directo: <a href="https://wa.me/5491130182380" style="color:#3bb497;">WhatsApp</a></p>
+  </footer>
+</body>
+</html>
